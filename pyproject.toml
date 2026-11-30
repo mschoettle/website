@@ -10,7 +10,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "prek==0.5.10",
+    "prek==0.5.11",
 ]
 
 # https://docs.astral.sh/uv/reference/settings/#configuration
