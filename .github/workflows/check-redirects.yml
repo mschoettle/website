@@ -29,7 +29,8 @@ jobs:
           docker compose up -d
       - name: Check stats website ID
         run: |
-          curl --silent http://localhost | grep --quiet 'data-website-id="test_website_id"'
+          # see: https://www.shellcheck.net/wiki/SC2337
+          grep --quiet 'data-website-id="test_website_id"' < <(curl --silent http://localhost)
       - name: Install uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         id: setup-uv
