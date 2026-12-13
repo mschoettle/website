@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v6.0.0
+    rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c  # frozen: v6.0.0
     hooks:
       - id: trailing-whitespace
         # let mdformat handle Markdown files
@@ -38,12 +38,12 @@ repos:
       - id: uv-lock
 
   - repo: https://github.com/crate-ci/typos
-    rev: v1.53.0
+    rev: 530a344fe896d73d3051f14d9985d10463c95fba  # frozen: v1.53.0
     hooks:
       - id: typos
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.40.0
+    rev: 5cd68003238a7d47422b94d96a5fa492667cc92c  # frozen: 0.40.0
     hooks:
       - id: check-github-workflows
         args: ["--verbose"]
@@ -54,7 +54,7 @@ repos:
         additional_dependencies: ['json5']
 
   - repo: https://github.com/executablebooks/mdformat
-    rev: 1.0.0
+    rev: 82912cdaea4fb830f751504486a7879c70526547  # frozen: 1.0.0
     hooks:
       - id: mdformat
         language: python
@@ -81,13 +81,13 @@ repos:
 
   # zizmor detects security vulnerabilities in GitHub Actions workflows.
   - repo: https://github.com/woodruffw/zizmor-pre-commit
-    rev: v1.33.1
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8  # frozen: v1.33.1
     hooks:
       - id: zizmor
 
   # actionlint for verifying correct syntax in GitHub Actions workflows.
   - repo: https://github.com/kjanat/actionlint
-    rev: v1.17.1
+    rev: 220b76cfa568e00ed8b3c476898f849a722b88e2  # frozen: v1.17.1
     hooks:
       - id: actionlint
         language: golang
