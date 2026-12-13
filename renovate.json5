@@ -11,6 +11,7 @@
     "schedule:weekly",
     "github>mschoettle/renovate-presets//presets/packages/actions-docker.json5",
     "github>mschoettle/renovate-presets//presets/packages/actions-github.json5",
+    "github>mschoettle/renovate-presets//presets/pin-pre-commit-digests-to-semver.json5",
   ],
   // https://docs.renovatebot.com/configuration-options/#assignees
   "assignees": [],
