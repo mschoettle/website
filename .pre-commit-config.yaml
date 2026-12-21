@@ -76,7 +76,7 @@ repos:
         language: node
         args: ["--config", ".github/markdownlint/pre-commit.markdownlint-cli2.yaml"]
         additional_dependencies:
-          - markdownlint-rule-max-one-sentence-per-line@0.0.2
+          - markdownlint-rule-max-one-sentence-per-line@0.1.0
           # - mkdocs-material-linter@1.5.3
 
   # zizmor detects security vulnerabilities in GitHub Actions workflows.
