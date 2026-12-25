@@ -70,7 +70,7 @@ repos:
           - mdformat-config==0.2.1
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.24.2
+    rev: f9ea9a3fc0aa417e7aa0eef0d2477acbc75278c3  # frozen: v0.25.0
     hooks:
       - id: markdownlint-cli2
         language: node
