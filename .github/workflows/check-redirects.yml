@@ -36,7 +36,7 @@ jobs:
         id: setup-uv
         with:
           # renovate: datasource=pypi dependency=uv
-          version: "0.13.13"
+          version: "0.14.0"
       - name: Check redirects
         run: |
           uv run --script .github/redirects/check_redirects.py
